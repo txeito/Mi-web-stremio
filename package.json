@@ -1,0 +1,14 @@
+{
+  "name": "stremio-addon-alldebrid-es",
+  "version": "1.0.0",
+  "description": "Complemento de Stremio con AllDebrid para películas y series en castellano (720p+)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "stremio-addon-sdk": "^1.3.1",
+    "axios": "^1.6.7"
+  }
+}
